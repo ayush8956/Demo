@@ -1,0 +1,14 @@
+spring.application.name=Project-03OnSpringDataJPA-TransientAnnotation
+
+#DataSource Cfg
+spring.datasource.driver-class-name=oracle.jdbc.driver.OracleDriver
+spring.datasource.url=jdbc:oracle:thin:@Localhost:1521:XE
+spring.datasource.username=rushi
+spring.datasource.password=rushi123
+spring.datasource.hikari.minimum-idle=10
+spring.datasource.hikari.keepalive-time=100000
+
+#JPA Hibernate Properties
+#spring.jpa.database-platform=org.hibernate.dialect.OracleDialect
+spring.jpa.show-sql=true
+spring.jpa.hibernate.ddl-auto=update

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xmlns:c="http://www.springframework.org/schema/c"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           https://www.springframework.org/schema/beans/spring-beans.xsd">
+                           
+                           <bean class="com.springcore.ci.Certi" name="cer" c:name="JAVA FULL STACK" />
+                          <!--  <constructor-arg value="JAVA FULL STACK"/>-->  
+                           
+                            <bean id="person" class="com.springcore.ci.Person"
+          c:name="Ayush"
+          c:personId="12"
+          c:certi-ref="cer" />
+                               
+          
+</beans>
